@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Khwaish Modi, Computer Science and Engineering student specializing in Data Science.">
+  <title>Khwaish Modi | Portfolio</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #657087;
+      --accent: #6657d9;
+      --accent-soft: #efedff;
+      --paper: #fbfbfe;
+      --line: #e7e8f0;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--paper); color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 5; background: rgba(251,251,254,.92);
+      backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
+    }
+    nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: -.04em; font-size: 1.15rem; text-decoration: none; }
+    .navlinks { display: flex; gap: 22px; flex-wrap: wrap; }
+    .navlinks a { text-decoration: none; color: var(--muted); font-size: .92rem; }
+    .navlinks a:hover { color: var(--accent); }
+    .hero { padding: 94px 0 78px; display: grid; grid-template-columns: 1.5fr .8fr; gap: 46px; align-items: center; }
+    .eyebrow { color: var(--accent); font-weight: 750; letter-spacing: .11em; text-transform: uppercase; font-size: .78rem; }
+    h1 { font-size: clamp(2.7rem, 6vw, 4.8rem); line-height: 1.04; letter-spacing: -.065em; margin: 14px 0 20px; }
+    .hero p { color: var(--muted); font-size: 1.1rem; max-width: 650px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .btn { display: inline-block; padding: 11px 18px; border-radius: 999px; text-decoration: none; font-weight: 700; border: 1px solid var(--line); }
+    .btn.primary { background: var(--accent); color: white; border-color: var(--accent); }
+    .profile-card { background: linear-gradient(145deg, #f0eeff, #fff); border: 1px solid #e4e0ff; border-radius: 28px; padding: 30px; box-shadow: 0 20px 60px rgba(43,35,100,.08); }
+    .initials { width: 78px; height: 78px; border-radius: 24px; display: grid; place-items: center; background: var(--accent); color: white; font-size: 1.8rem; font-weight: 800; }
+    .profile-card h2 { margin: 20px 0 4px; font-size: 1.35rem; }
+    .profile-card p { margin: 0; font-size: .96rem; }
+    .mini { margin-top: 22px; padding-top: 18px; border-top: 1px solid #dedaf8; color: var(--muted); font-size: .9rem; }
+    section { padding: 58px 0; }
+    .section-head { margin-bottom: 26px; }
+    .section-head h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.045em; }
+    .section-head p { color: var(--muted); margin: 6px 0 0; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+    .card { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 24px; }
+    .card h3 { margin: 0 0 8px; font-size: 1.12rem; }
+    .card p { color: var(--muted); margin: 0; }
+    .taglist { display: flex; flex-wrap: wrap; gap: 9px; }
+    .tag { background: var(--accent-soft); color: #5144b4; border-radius: 999px; padding: 7px 12px; font-size: .9rem; font-weight: 650; }
+    .meta { color: var(--accent); font-size: .86rem; font-weight: 750; margin-bottom: 8px; }
+    .stack { display: grid; gap: 14px; }
+    .rowcard { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: start; }
+    .rowcard small { color: var(--muted); }
+    .highlight { background: #f3f2ff; border: 1px solid #e7e4ff; border-radius: 20px; padding: 25px; }
+    footer { border-top: 1px solid var(--line); padding: 30px 0 42px; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 720px) {
+      .hero { grid-template-columns: 1fr; padding: 65px 0 45px; gap: 28px; }
+      .grid { grid-template-columns: 1fr; }
+      .navlinks { gap: 12px; font-size: .85rem; }
+      .wrap { width: min(100% - 28px, 1080px); }
+      .rowcard { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home">KM.</a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#experience">Leadership</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">CSE • Data Science</div>
+        <h1>Hi, I'm<br>Khwaish Modi.</h1>
+        <p>I'm a Computer Science and Engineering student interested in AI, Machine Learning, and Data Analytics. I enjoy learning new technologies and finding ways to use them to solve real-world problems.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my work</a>
+          <a class="btn" href="mailto:modikhwaish6@gmail.com">Get in touch</a>
+        </div>
+      </div>
+      <aside class="profile-card">
+        <div class="initials">KM</div>
+        <h2>Khwaish Modi</h2>
+        <p>Student • Aspiring Data & AI Professional</p>
+        <div class="mini">Pallavi Engineering College<br>CGPA: 8.9</div>
+      </aside>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">A little about me</div><h2>Curious by nature. Always learning.</h2></div>
+        <div class="highlight">
+          I'm currently pursuing B.Tech in Computer Science and Engineering with a specialization in Data Science at Pallavi Engineering College. Along with building my technical skills, I enjoy being involved in student communities and organizing college activities. These experiences have helped me become a better communicator, collaborator, and problem-solver. I'm looking for opportunities to learn from real projects, contribute to a team, and grow professionally.
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">What I work with</div><h2>Skills</h2><p>Tools and concepts I've learned through coursework, training, and projects.</p></div>
+        <div class="card">
+          <div class="taglist">
+            <span class="tag">Python</span><span class="tag">C</span><span class="tag">SQL</span>
+            <span class="tag">Excel</span><span class="tag">HTML</span><span class="tag">CSS</span>
+            <span class="tag">JavaScript</span><span class="tag">Power BI</span><span class="tag">Pandas</span>
+            <span class="tag">Scikit-learn</span><span class="tag">DSA</span><span class="tag">DBMS</span>
+            <span class="tag">OOP</span><span class="tag">Problem Solving</span><span class="tag">Communication</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Things I've built</div><h2>Projects</h2></div>
+        <div class="grid">
+          <article class="card">
+            <div class="meta">AI • OCR • NLP</div>
+            <h3>AI-powered Document Management System</h3>
+            <p>Developing an AI-powered system that uses OCR and NLP to help organize, retrieve, and verify documents intelligently.</p>
+          </article>
+          <article class="card">
+            <div class="meta">Machine Learning • Data Analytics</div>
+            <h3>Stock Market Price Prediction</h3>
+            <p>Built a machine learning model using historical stock data, data preprocessing, and predictive analytics to estimate future market trends.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Beyond the classroom</div><h2>Leadership & involvement</h2></div>
+        <div class="stack">
+          <article class="card rowcard">
+            <div><h3>Secretary — Computer Society of India, PEC Student Council</h3><p>Organized and hosted hackathons, events, and workshops for 150+ college students.</p></div>
+            <small>Sep 2025 – Present</small>
+          </article>
+          <article class="card rowcard">
+            <div><h3>Event Management — Crew United, E-Cell PEC</h3><p>Supported event planning, logistics, team coordination, and on-ground execution for E-Cell activities.</p></div>
+            <small>Jun 2026 – Present</small>
+          </article>
+          <article class="card rowcard">
+            <div><h3>Marketing & Publicity — Crew United, E-Cell PEC</h3><p>Worked on event promotions, social media campaigns, poster design, and audience outreach.</p></div>
+            <small>Nov 2025 – Dec 2025</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Learning & recognition</div><h2>Certifications and achievements</h2></div>
+        <div class="grid">
+          <article class="card"><h3>AI & ML — Vishlesan i-Hub, IIT Patna</h3><p>Training in AI/ML fundamentals, core machine learning, deep learning, NLP, and emerging trends.</p></article>
+          <article class="card"><h3>DSA for Deeptech Bootcamp — Brainovision</h3><p>Covered Java, OOP, arrays, strings, recursion, and time complexity.</p></article>
+          <article class="card"><h3>Data Analytics Masterclass — Novitech</h3><p>Covered Excel, Tableau, Power BI, SQL, ML, and NLP.</p></article>
+          <article class="card"><h3>Highlights</h3><p>Top 20 in NEC Basic Track 2025 • 1st place in TechClash (Debate) • Hosted and organized 10+ college events.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Let's connect</div><h2>Have an opportunity or a project in mind?</h2><p>I'd be happy to connect and learn more.</p></div>
+        <div class="card">
+          <h3>Khwaish Modi</h3>
+          <p>Email: <a href="mailto:modikhwaish6@gmail.com">modikhwaish6@gmail.com</a></p>
+          <p style="margin-top:8px">LinkedIn and GitHub links can be added here once you have the profile URLs ready.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© 2026 Khwaish Modi · Personal portfolio</div></footer>
+</body>
+</html>
